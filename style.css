@@ -1,0 +1,48 @@
+body {
+    background-color: #8f8787;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+}
+header {
+    background-color: black;
+
+    padding: 20px;
+        h1  {
+            color: #e4d9d9;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+                }
+            }
+
+    footer {
+        background-color: black;
+        padding:   20px;
+        p {
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+        }
+    }
+
+    main {
+        width: 400px;
+        margin: 20px auto;
+        img {
+            width: 100%;
+            border-radius: 50px;
+        }
+        section {
+            background-color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+            border-radius:  15px;
+            padding: 15px;
+            border-radius:  15px;
+            margin:  15px 0;
+            h2{text-align: center;}
+        }
+    }
+}
+
+@media  (min-width: 480px) {
+    body {background-color: black; }
+    main{width 100px}
+}
